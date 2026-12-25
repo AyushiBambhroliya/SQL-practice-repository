@@ -1,0 +1,79 @@
+day1 
+create database sql;
+use db_sql;
+
+
+create table employee
+(
+      emp_id int primary key,
+      name varchar(50),
+      department varchar(50),
+      salary int,
+      city varchar(50)
+);
+
+insert into employee values
+(1, 'Amit', 'IT', 35000, 'Surat'),
+(2, 'Riya', 'HR', 30000, 'Mumbai'),
+(3, 'Neha', 'IT', 45000, 'Surat'),
+(4, 'Raj', 'Finance', 40000, 'Delhi'),
+(5, 'Priya', 'HR', 32000, 'Surat'),
+(6, 'Karan', 'IT', 50000, 'Mumbai'),
+(7, 'Meera', 'Finance', 38000, 'Delhi');
+
+1.select *from employee;
+
+2.select name from employee;
+
+3.select DISTINCT department from employee;
+
+
+4.select *from employee where salary > 35000;
+
+5.select *from employee where city = 'Surat';
+
+
+6.select *from employee order by salary DESC;
+
+7.select *from employee order by salary desc limit 3;
+
+
+
+
+8.select *from employee where salary > 30000 and department = 'IT';
+
+
+9.select *from employee where department = 'HR' or department = 'Finance';
+
+
+10.select *from employee where city != 'Surat';
+
+11.select *from employee where city != 'Mumbai';
+
+12.select *from employee where salary between 30000 and 45000;
+
+
+13.select *from employee where department in('IT','HR');
+
+
+
+14.select *from employee where name like 'A%';
+
+15. select *from employee where salary  < 40000;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
