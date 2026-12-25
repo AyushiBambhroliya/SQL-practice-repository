@@ -1,0 +1,147 @@
+day2
+
+
+1.select count(*) from employee;
+2. select sum(salary) from employee;
+3.select avg(salary)from employee;
+4.select max(salary)from employee;
+5. select min(salary)from employee;
+6.select count(*) from employee where department = 'IT';
+
+7.select sum(salary) from employee where department = 'HR';
+
+
+8. select avg(salary) from employee where city = 'Surat';
+
+9. select max(salary) from employee where department = 'Finance';
+
+
+10. select min(salary) from employee where department = 'IT';
+
+
+11.select city,count(*) from employee group by city;
+
+12. select department,count(*) from employee group by department;
+
+13. select department,avg(salary) from employee group by department;
+
+
+
+14. select department,sum(salary) from employee group by department having sum(salary) > 70000;
+
+15.select department,avg(salary) from employee group by department having avg(salary) > 35000;
+
+
+16. select city,count(*) from employee group by city;
+
+17.select department,sum(salary) from employee group by department;
+
+
+18. select city,avg(salary) from employee group by city;
+
+19. select department,max(salary) from employee group by department;
+
+20. select department,city,count(*) from employee group by department,city;
+
+21. select department,count(*) from employee group by department having count(*) > 2;
+
+
+
+
+
+
+22. select city,count(*) from employee group by city having count(*) > 2;
+
+23.
+select department,avg(salary) from employee group by department having avg(salary) > 35000;
+
+
+24.
+select department,sum(salary) from employee group by department having sum(salary) >= 70000;
+
+25. 
+
+select city,avg(salary) as average_salary from employee group by city ORDER BY average_salary desc;
+
+26.select department,count(*) as employee_count from employee group by department order by employee_count desc;
+
+
+27.
+ 
+select department,count(*) as employee_count,avg(salary) as avg_salary from employee group by department having count(*) > 2 and avg(salary) > 35000;
+
+28.
+
+select city,sum(salary) as total from employee group by city having sum(salary) > 70000 order by total desc;
+
+29.
+
+select department,sum(salary) as total_salary from employee group by department order by total_salary desc limit 1;
+
+30.
+
+select city,avg(salary) as avg_salary from employee group by city order by avg_salary asc limit 1;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
