@@ -1,0 +1,90 @@
+day 4
+Display employee names with their department and salary.
+1.select name,department,salary from employee;
+Find the employee receiving the highest salary.
+2.select *from employee order by salary desc limit 1;
+
+
+Find the third-highest distinct salary.
+
+3. select distinct salary from employee order by salary desc limit 1 offset 2;
+
+
+Find employees earning more than their department's average salary.
+4.
+select *from employee e where salary > (select avg(salary) from employee where department = e.department);
+
+
+Find departments having the highest total salary.
+5.
+
+
+select department,sum(salary) as total from employee group by department order by total desc limit 1;
+
+
+6.
+Display employees whose salary is equal to the maximum salary.
+
+
+select *from employee where salary = (select max(salary) from employee);
+
+7.Find employees who live in the same city as Amit.
+select *from employee where city = (select city from employee where name = 'Amit');
+
+
+8.Display departments that have no more than 2 employees.
+
+
+select department ,count(*) as total from employee group by department having count(*) <= 2;
+
+
+9.Find the second-lowest distinct salary.
+
+
+
+select distinct salary from employee order by salary asc limit 1 offset 1;
+
+
+10.Increase every IT employee's salary by 10%.
+
+
+update employee set salary = salary*1.10 where department = 'IT";
+
+
+11. Display employees with salaries below the overall average.
+
+select *from employee where salary < (select avg(salary) from employee);
+
+12..Find the department with the maximum number of employees.
+
+
+select department ,count(*) as total from employee group by department order by total desc limit 1;
+
+
+13.
+Display employee names in uppercase.
+
+
+select upper(name) as name from employee;
+
+14.Find employees whose names contain the letter 'a'.
+
+
+select *from employee where name like '%a%';
+
+15.Display department-wise highest and lowest salary together.
+
+select department,max(salary) as mt,min(salary) as mit from employee group by department;
+
+
+
+
+
+
+
+
+
+
+
+
+
